@@ -1,0 +1,14 @@
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = false
+
+[theme]
+base = "dark"
+primaryColor = "#00C49A"
+backgroundColor = "#0f1117"
+secondaryBackgroundColor = "#0a0d14"
+textColor = "#e0e0e0"
+
+[client]
+showErrorDetails = true
